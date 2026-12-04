@@ -1,0 +1,4 @@
+numpy>=1.26.0
+jsonschema>=4.21.0
+# Optional: Install cupy-cuda12x on target NVIDIA RTX Pro 6000 / Jetson hardware
+# cupy-cuda12x>=13.0.0
