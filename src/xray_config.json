@@ -1,0 +1,36 @@
+{
+  "system_id": "GE-RT-XRAY-DR-001",
+  "manufacturer": "General Electric HealthCare (OEM Partner)",
+  "facility_metadata": {
+    "facility_name": "VirusTC Clinical Imaging Center",
+    "room_id": "RAD-SUITE-01",
+    "latitude_deg": 47.6062,
+    "longitude_deg": -122.3321
+  },
+  "xray_generator_and_tube": {
+    "tube_voltage_min_kvp": 40.0,
+    "tube_voltage_max_kvp": 150.0,
+    "tube_current_max_ma": 800.0,
+    "focal_spot_mm": 0.6,
+    "total_filtration_mm_al": 2.7,
+    "source_to_image_distance_cm": 100.0,
+    "lead_collimator_thickness_mm": 3.0
+  },
+  "flat_panel_detector": {
+    "scintillator_material": "CsI:Tl (Cesium Iodide)",
+    "rows": 3072,
+    "cols": 3072,
+    "pixel_pitch_um": 140.0,
+    "hex_logic_min_v": 0.0,
+    "hex_logic_max_v": 1.0,
+    "hex_states": 16,
+    "pcie_lanes": 16
+  },
+  "power_and_thermal": {
+    "ac_mains_volts": 480,
+    "ac_phases": 3,
+    "nvidia_gpu_model": "NVIDIA RTX Pro 6000 Blackwell",
+    "nvidia_gpu_tdp_watts": 300,
+    "cooling_mode": "3D_VAPOR_CHAMBER_ACTIVE"
+  }
+}
